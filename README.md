@@ -1,94 +1,174 @@
-# E-Commerce Product Catalog & Cart Application
+# 🛍️ E-Commerce Product Catalog & Cart Application
 
-A lightweight, feature-packed Flutter E-Commerce application built with modern clean architecture, Provider state management, FakeStoreAPI integration, local persistence, and Material 3 design.
+A modern Flutter-based E-Commerce application that allows users to browse products, search items, filter categories, manage shopping carts, and simulate checkout. The application uses Provider for state management and FakeStoreAPI for fetching product data.
 
----
+## 🚀 Project Overview
 
-## 🌟 Key Features
+This project demonstrates how to build a shopping application using Flutter with API integration, reusable widgets, local data persistence, and responsive user interfaces.
 
-1. **Authentication (Login Screen)**:
-   - Email & password format validation.
-   - Show/Hide password toggle.
-   - User session persistence using `SharedPreferences`.
+## ✨ Key Features
 
-2. **Product Catalog (Home Screen)**:
-   - Live product fetching from `https://fakestoreapi.com/products`.
-   - Dynamic real-time Search Bar (filters title & description instantly).
-   - Category filter chips row ("All", "electronics", "jewelery", etc.).
-   - View mode toggle (Grid View vs List View).
-   - Sorting options (Price: Low to High, High to Low, Rating).
-   - Light & Dark theme toggle.
-   - Cart badge with real-time total item count.
-   - Pull-to-refresh (`RefreshIndicator`).
+### 🔐 1. User Authentication
+- Login screen with email and password validation.
+- Show and hide password functionality.
+- Save login session using SharedPreferences.
 
-3. **Product Details Screen**:
-   - Hero transition for product images.
-   - Star rating bar and customer review count.
-   - In-stock badge and price tags.
-   - Full product description.
-   - Sticky bottom action bar with quantity selector (+ / -) and Add to Cart action.
+### 🛒 2. Product Catalog
+- Fetch products from FakeStoreAPI.
+- Search products by name and description.
+- Filter products by category.
+- Grid view and List view options.
+- Sort products by price and rating.
+- Light and Dark theme support.
+- Pull-to-refresh functionality.
 
-4. **Cart Screen**:
-   - Itemized list with quantity controls and delete action.
-   - Dynamic Order Summary (Subtotal, 5% Tax, and Grand Total).
-   - Empty cart state with quick link to catalog.
-   - Clear cart confirmation dialog.
-   - Checkout simulation dialog.
+### 📦 3. Product Details
+- Display product images and descriptions.
+- Show product price and ratings.
+- Display stock information.
+- Add products to the shopping cart.
+- Increase or decrease product quantity.
 
-5. **Bonus Capabilities**:
-   - **Local Persistence**: `SharedPreferences` saves authentication state, cart items, and theme mode across app restarts.
-   - **Automated Tests**: Comprehensive unit tests for state logic & models, plus widget tests.
+### 🛍️ 4. Shopping Cart
+- View selected products.
+- Update product quantities.
+- Remove products from cart.
+- Calculate subtotal and tax.
+- Display total order amount.
+- Clear cart confirmation.
+- Checkout simulation.
 
----
+### 💾 5. Local Storage
+- Save login session.
+- Store cart information.
+- Remember theme preferences.
+- Maintain saved data after restarting the app.
 
-## 🏗️ Architecture & Project Structure
+## 🛠️ Technologies Used
+
+| Technology | Purpose |
+|---|---|
+| Flutter | Mobile application development |
+| Dart | Programming language |
+| Provider | State management |
+| REST API | Fetch product information |
+| FakeStoreAPI | Product data source |
+| SharedPreferences | Local data storage |
+| Material 3 | User interface design |
+| Git & GitHub | Version control |
+
+## 🏗️ Project Structure
 
 ```text
 lib/
-├── main.dart                      # App entry point, MultiProvider & Theme setup
+│
+├── main.dart
+│
 ├── models/
-│   ├── product.dart               # Product & Rating data models
-│   └── cart_item.dart             # CartItem model with total calculation
+│   ├── product.dart
+│   └── cart_item.dart
+│
 ├── services/
-│   ├── api_service.dart           # HTTP client for FakeStoreAPI
-│   └── storage_service.dart       # SharedPreferences persistence layer
+│   ├── api_service.dart
+│   └── storage_service.dart
+│
 ├── providers/
-│   ├── auth_provider.dart         # Auth state & validation logic
-│   ├── product_provider.dart      # Catalog, search, filtering & sorting state
-│   ├── cart_provider.dart         # Cart state, quantities & price calculation
-│   └── theme_provider.dart        # Light/Dark mode state
+│   ├── auth_provider.dart
+│   ├── product_provider.dart
+│   ├── cart_provider.dart
+│   └── theme_provider.dart
+│
 ├── views/
-│   ├── login_screen.dart          # Login form view
-│   ├── product_list_screen.dart   # Product catalog & search view
-│   ├── product_detail_screen.dart # Detailed product info view
-│   └── cart_screen.dart           # Shopping cart & checkout view
+│   ├── login_screen.dart
+│   ├── product_list_screen.dart
+│   ├── product_detail_screen.dart
+│   └── cart_screen.dart
+│
 └── widgets/
-    ├── product_card.dart          # Reusable grid/list product card
-    ├── cart_item_tile.dart        # Reusable cart row tile
-    ├── loading_shimmer.dart       # Shimmer placeholder skeleton loader
-    └── error_view.dart            # Offline / API error display
+    ├── product_card.dart
+    ├── cart_item_tile.dart
+    ├── loading_shimmer.dart
+    └── error_view.dart
 ```
+
+## ⚙️ Installation & Setup
+
+### 1. Clone the Repository
+
+```bash
+git clone https://github.com/fathimanadin824-glitch/card_application_app.git
+```
+
+### 2. Open Project Folder
+
+```bash
+cd card_application_app
+```
+
+### 3. Install Dependencies
+
+```bash
+flutter pub get
+```
+
+### 4. Run the Application
+
+```bash
+flutter run
+```
+
+### 5. Run Tests
+
+```bash
+flutter test
+```
+
+## 🌐 API Integration
+
+This application uses FakeStoreAPI to retrieve product information.
+
+API Endpoint:
+
+https://fakestoreapi.com/products
+
+The API provides product names, prices, descriptions, images, categories, and ratings.
+
+## 📸 Application Screenshots
+
+Add your actual application screenshots here.
+
+```text
+screenshots/
+├── login.png
+├── home.png
+├── product_details.png
+└── cart.png
+```
+
+Example:
+
+```markdown
+![Home Screen](screenshots/home.png)
+```
+
+## 🎯 Learning Outcomes
+
+- Flutter application development.
+- REST API integration.
+- Provider state management.
+- Reusable Flutter widgets.
+- Local data persistence.
+- Shopping cart calculations.
+- Responsive UI design.
+
+## 👩‍💻 Developer
+
+**Fathima Nadin PT**
+
+Flutter Developer
+
+GitHub: https://github.com/fathimanadin824-glitch
 
 ---
 
-## 🚀 How to Run the Project
-
-1. **Get Dependencies**:
-   ```bash
-   flutter pub get
-   ```
-
-2. **Run Analysis**:
-   ```bash
-   flutter analyze
-   ```
-
-3. **Run Unit & Widget Tests**:
-   ```bash
-   flutter test
-   ```
-
-4. **Run Application**:
-   ```bash
-   flutter run
-   ```
+⭐ Thank you for visiting my project! Feel free to explore the repository.   ```
