@@ -171,4 +171,4 @@ GitHub: https://github.com/fathimanadin824-glitch
 
 ---
 
-⭐ Thank you for visiting my project! Feel free to explore the repository.   ```
+
