@@ -133,24 +133,6 @@ https://fakestoreapi.com/products
 
 The API provides product names, prices, descriptions, images, categories, and ratings.
 
-## 📸 Application Screenshots
-
-Add your actual application screenshots here.
-
-```text
-screenshots/
-├── login.png
-├── home.png
-├── product_details.png
-└── cart.png
-```
-
-Example:
-
-```markdown
-![Home Screen](screenshots/home.png)
-```
-
 ## 🎯 Learning Outcomes
 
 - Flutter application development.
